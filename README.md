@@ -39,6 +39,7 @@ I am interested in building systems that are reliable, explainable and auditable
 | Project | Overview |
 | --- | --- |
 | [Shuffle Sharding](https://github.com/HWhitworth95/Shuffle_Sharding) | Gymnasium and NetworkX environment for evaluating shuffle sharding as a defence against targeted link flooding in low Earth orbit satellite networks. |
+| [5G SDN Moving Target Defence Routing](https://github.com/HWhitworth95/HWhitworth95/tree/main/environments/mtd-routing) | Gymnasium environment for adaptive path selection under changing link conditions and simulated attacker knowledge, with route-switching costs and static, random and greedy baselines. |
 
 ### Research and Presentations
 
