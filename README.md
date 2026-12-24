@@ -8,7 +8,7 @@ I am interested in building systems that are reliable, explainable and auditable
 
 ## Project directory
 
-[Healthcare and Medical AI](#healthcare-and-medical-ai) · [Agentic AI and Multi-Agent Systems](#agentic-ai-and-multi-agent-systems) · [Cybersecurity and Telecommunications](#cybersecurity-and-telecommunications) · [Research and Presentations](#research-and-presentations)
+[Healthcare and Medical AI](#healthcare-and-medical-ai) · [Agentic AI and Multi-Agent Systems](#agentic-ai-and-multi-agent-systems) · [Cybersecurity and Telecommunications](#cybersecurity-and-telecommunications) · [Environments](#environments) · [Research and Presentations](#research-and-presentations)
 
 ### Healthcare and Medical AI
 
@@ -33,6 +33,11 @@ I am interested in building systems that are reliable, explainable and auditable
 | Project | Overview |
 | --- | --- |
 | [5G Aviation Network DDoS Detection](https://github.com/HWhitworth95/5G-Aviation-Networks-Using-Novel-AI-Approach-for-DDoS-Detection) | Implementation of GAF-CNN-GRU methodology for network intrusion detection, developed during my research at Cranfield University and published in IEEE Access in 2023. |
+
+### Environments
+
+| Project | Overview |
+| --- | --- |
 | [Shuffle Sharding](https://github.com/HWhitworth95/Shuffle_Sharding) | Gymnasium and NetworkX environment for evaluating shuffle sharding as a defence against targeted link flooding in low Earth orbit satellite networks. |
 
 ### Research and Presentations
